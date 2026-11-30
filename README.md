@@ -4,6 +4,10 @@
 
 Sou estudante de Análise e Desenvolvimento de Sistemas na UFBRA, em Maceió, AL. Minha experiência anterior com clientes, campanhas e indicadores orienta meu interesse por soluções que conectam tecnologia e necessidades de negócio.
 
+## Portfólio
+
+[Conheça meu portfólio de Dados e IA](https://guilherme-moura-dados-ia.sagecastle5.chatgpt.site)
+
 ## Projetos em destaque
 
 ### [Análise de campanhas com Python e SQL](https://github.com/mouragui/analise-campanhas-python-sql)
