@@ -10,11 +10,11 @@ Sou estudante de Análise e Desenvolvimento de Sistemas na UFBRA, em Maceió, AL
 
 ## Projetos em destaque
 
+### [Estudaí | Agente de IA e automação de planejamento](https://github.com/mouragui/mouragui/blob/main/estudai-case-study.md)
+Projeto autoral com React/TypeScript, Python/FastAPI, LangChain e integração com APIs de IA. O estudo de caso apresenta a arquitetura conceitual, a geração de planos com restrições de tempo e os resultados dos testes de integração do tutor. O código-fonte permanece privado.
+
 ### [Análise de campanhas com Python e SQL](https://github.com/mouragui/analise-campanhas-python-sql)
 Estudo de portfólio iniciado com apoio de IA, com dados públicos da UCI. Inclui validação de dados, agregações em SQLite, relatório, métricas e testes. Comparações descritivas, sem prometer causalidade ou resultados comerciais.
-
-### Estudaí
-Projeto autoral de planejamento de estudos, com React/TypeScript, Python/FastAPI, recursos de IA e testes. O código é privado; posso apresentar a estrutura e minha participação em uma conversa.
 
 ## Tecnologias e aprendizado
 
